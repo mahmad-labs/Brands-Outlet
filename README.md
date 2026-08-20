@@ -269,6 +269,6 @@ For website audits, Shopify optimization, ecommerce improvements, or technical i
 
 **Live Store:** [brandsoutlet.online](https://brandsoutlet.online)
 
-**GitHub:** [Your GitHub Profile](https://github.com/)
+**GitHub:** [Your GitHub Profile](https://github.com/mahmad-labs)
 
-**LinkedIn:** [Your LinkedIn Profile](https://www.linkedin.com/)
+**LinkedIn:** [Your LinkedIn Profile](https://www.linkedin.com/in/mahmad-labs/)

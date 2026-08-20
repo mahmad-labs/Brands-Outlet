@@ -1,0 +1,12 @@
+brandsoutlet-shopify/
+│
+├── README.md
+│
+├── screenshots/
+│   ├── homepage.png
+│   ├── product-page.png
+│   ├── collection-page.png
+│   └── mobile-view.png
+│
+└── documentation/
+    └── optimization.md
